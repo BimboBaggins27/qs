@@ -1,33 +1,64 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#14213d">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="QS">
-  <title>QS - site quotes</title>
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="apple-touch-icon" href="icon-192.png">
-  <link rel="icon" href="icon-192.png">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; style-src 'self'; script-src 'self'; connect-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#F2F2F1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="QS">
+<meta name="format-detection" content="telephone=no">
+<title>QS</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css?v=2026-12-08-a">
 </head>
 <body>
-  <header class="top">
-    <button class="back" id="back" aria-label="Back" hidden>&#8249;</button>
-    <h1 id="title">QS</h1>
-    <span class="demo" id="demo">DEMO</span>
-  </header>
-  <main id="view" tabindex="-1"></main>
-  <nav class="tabs" id="tabs">
-    <a href="#/" data-tab="jobs"><span>&#9632;</span>Jobs</a>
-    <a href="#/rates" data-tab="rates"><span>R</span>Rates</a>
-    <a href="#/company" data-tab="company"><span>&#9881;</span>Company</a>
-  </nav>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="calc.js"></script>
-  <script src="rates.js"></script>
-  <script src="app.js"></script>
+<nav class="nav" id="nav" aria-label="Main"></nav>
+<header class="top">
+  <div class="top-l"><h1 id="title">QS</h1><p id="sub"></p></div>
+  <div class="top-r">
+    <button class="rough" id="update" type="button" hidden>Update ready - reload</button>
+    <a class="rough" id="demo-chip" href="#settings" hidden>Demo data</a>
+    <a class="icon-btn" id="gear" href="#settings" aria-label="Settings"></a>
+  </div>
+</header>
+<main id="view" tabindex="-1">
+<noscript><div class="nojs">
+  <h2>QS needs scripts to run</h2>
+  <p>QS works in Safari, Chrome or Edge with JavaScript switched on. It runs on this device only: nothing is sent anywhere.</p>
+</div></noscript>
+</main>
+<div class="bar" id="bar" hidden></div>
+<div class="lock" id="lock" hidden>
+  <form class="lock-in" id="lock-form" autocomplete="off" novalidate>
+    <h2>QS is locked</h2>
+    <label class="f"><span>PIN</span><input id="lock-pin" name="pin" type="password" inputmode="numeric" autocomplete="off" enterkeyhint="go" aria-describedby="lock-msg"></label>
+    <p class="hint flag" id="lock-msg" role="status" aria-live="polite"></p>
+    <button class="btn btn-primary btn-wide" type="submit" id="lock-go">Unlock</button>
+    <p class="hint">This is a screen lock, not encryption: it keeps the screens shut, it does not scramble the data on the device.</p>
+    <button class="linkbtn" type="button" id="lock-forgot">Forgot the PIN?</button>
+  </form>
+</div>
+<div class="sheet-wrap" id="sheet" hidden><div class="sheet" id="sheet-in" role="dialog" aria-modal="true"></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="calc.js?v=2026-12-08-a"></script>
+<script src="money.js?v=2026-12-08-a"></script>
+<script src="records.js?v=2026-12-08-a"></script>
+<script src="db.js?v=2026-12-08-a"></script>
+<script src="demo.js?v=2026-12-08-a"></script>
+<script src="ui.js?v=2026-12-08-a"></script>
+<script src="core.js?v=2026-12-08-a"></script>
+<script src="v-today.js?v=2026-12-08-a"></script>
+<script src="v-quote.js?v=2026-12-08-a"></script>
+<script src="v-claim.js?v=2026-12-08-a"></script>
+<script src="v-slips.js?v=2026-12-08-a"></script>
+<script src="v-money.js?v=2026-12-08-a"></script>
+<script src="v-settings.js?v=2026-12-08-a"></script>
+<script src="print.js?v=2026-12-08-a"></script>
+<script src="app.js?v=2026-12-08-a"></script>
 </body>
 </html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14213d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="QS">
+  <title>QS - previous version</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <button class="back" id="back" aria-label="Back" hidden>&#8249;</button>
+    <h1 id="title">QS</h1>
+    <span class="demo" id="demo">DEMO</span>
+    <a class="newqs" href="../">New QS &#8250;</a>
+  </header>
+  <main id="view" tabindex="-1"></main>
+  <nav class="tabs" id="tabs">
+    <a href="#/" data-tab="jobs"><span>&#9632;</span>Jobs</a>
+    <a href="#/rates" data-tab="rates"><span>R</span>Rates</a>
+    <a href="#/company" data-tab="company"><span>&#9881;</span>Company</a>
+  </nav>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="calc.js"></script>
+  <script src="rates.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
